@@ -21,13 +21,22 @@ header{
   padding: 10px;
 }
 
-header nav{
+header nav {
   display: flex;
   justify-content: center;
   gap: 15px;
 }
 
-header nav a.active {
+.host-nav {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-top: 20px;
+  margin-left: 15px;
+}
+
+header nav a.active,
+.host-nav a.active {
   text-decoration: none;
   background-color: #6b6b6b;
   padding: 4px 12px;
